@@ -9,7 +9,7 @@ import Contact from './component/Contact/Contact'
 import Portfolio from './component/Portfolio/Portfolio'
 
 let route= createBrowserRouter([
-  {path:'',element:<Layout/>,children:[
+  {path:'/startFramework/',element:<Layout/>,children:[
     {index:true,element:<About/>},
     {path:'about',element:<About/>},
     {path:'contact',element:<Contact/>},
